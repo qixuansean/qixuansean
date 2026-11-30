@@ -1,80 +1,98 @@
-```text
- ██████╗ ██╗██╗  ██╗██╗   ██╗ █████╗ ███╗   ██╗
-██╔═══██╗██║╚██╗██╔╝██║   ██║██╔══██╗████╗  ██║
-██║   ██║██║ ╚███╔╝ ██║   ██║███████║██╔██╗ ██║
-██║▄▄ ██║██║ ██╔██╗ ╚██╗ ██╔╝██╔══██║██║╚██╗██║
-╚██████╔╝██║██╔╝ ██╗ ╚████╔╝ ██║  ██║██║ ╚████║
- ╚══▀▀═╝ ╚═╝╚═╝  ╚═╝  ╚═══╝  ╚═╝  ╚═╝╚═╝  ╚═══╝
+# `QIXUAN SEAN`
 
-                 Q I X U A N  S E A N
-              INDEPENDENT DEVELOPER
-```
+<div align="center">
 
-# `> whoami`
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=900&color=42E6B2&center=true&vCenter=true&width=650&lines=INDEPENDENT+DEVELOPER;BUILDING+THE+UNBUILT.;EXPLORING+WHAT'S+POSSIBLE.;THINK.+BUILD.+EXPERIMENT." alt="Typing SVG" />
 
-```bash
-$ whoami
-Qixuan Sean
-
-$ role
-Independent Developer
-
-$ location
-Malaysia
-
-$ interests
-AI / Systems / Open Source / Experimental Software
-
-$ philosophy
-Build what doesn't exist.
-```
-
-## `> about`
-
-I explore the intersection of software engineering, artificial intelligence, and experimental technology.
-
-I enjoy building systems, experimenting with unconventional ideas, and turning ambitious concepts into working software.
-
-## `> current_focus`
-
-- AI systems & intelligent tooling
-- Experimental software architecture
-- Open-source development
-- Low-resource AI research
-- Creative developer tools
-
-## `> tech_stack`
+<br>
 
 ```text
-LANGUAGES    Python · JavaScript · TypeScript
-FRAMEWORKS   PySide6 · React
-AI           Ollama · LLMs · AI Tooling
-TOOLS        Git · GitHub · VS Code · OpenCode
-PLATFORMS    Windows · Linux · Android
+  ██████╗ ██╗██╗  ██╗██╗   ██╗ █████╗ ███╗   ██╗
+ ██╔═══██╗██║╚██╗██╔╝██║   ██║██╔══██╗████╗  ██║
+ ██║   ██║██║ ╚███╔╝ ██║   ██║███████║██╔██╗ ██║
+ ██║▄▄ ██║██║ ██╔██╗ ╚██╗ ██╔╝██╔══██║██║╚██╗██║
+ ╚██████╔╝██║██╔╝ ██╗ ╚████╔╝ ██║  ██║██║ ╚████║
+  ╚══▀▀═╝ ╚═╝╚═╝  ╚═╝  ╚═══╝  ╚═╝  ╚═╝╚═╝  ╚═══╝
 ```
 
-## `> projects`
+**INDEPENDENT DEVELOPER · MALAYSIA**
 
-| Project | Description |
-|---|---|
-| OCN | Experimental intelligent computing system |
-| RemoteRAM | Exploring remote memory architecture |
-| SOL-RA | Experimental software development |
+[Website](https://ngqixuan.com) · [GitHub](https://github.com/qixuansean)
 
-## `> connect`
-
-GitHub: [@qixuansean](https://github.com/qixuansean)
-
-Website: [ngqixuan.com](https://ngqixuan.com)
+</div>
 
 ---
 
-```text
-[ SYSTEM STATUS: BUILDING ]
+### `01 / ABOUT`
 
-No limits predefined.
-No ideas discarded prematurely.
-Always experimenting.
+```bash
+$ whoami
+> Qixuan Sean
 
-EOF
+$ location
+> Malaysia
+
+$ mission
+> Exploring ideas beyond conventional boundaries.
+> Turning experimental concepts into real software.
 ```
+
+I build, experiment, and explore the intersection of software engineering, AI, and unconventional computing.
+
+I am particularly interested in creating things that challenge how we normally think about technology.
+
+### `02 / CURRENT EXPLORATIONS`
+
+| Domain | Focus |
+|:---|:---|
+| AI | Local AI, intelligent systems, LLM tooling |
+| Systems | Memory architecture, computing experiments |
+| Software | Developer tools, application architecture |
+| Open Source | Building and improving useful projects |
+
+### `03 / PROJECTS`
+
+**OCN** — Experimental intelligent computing architecture.
+
+**RemoteRAM** — Exploring distributed memory between devices.
+
+**SOL-RA** — Experimental software project.
+
+### `04 / TECH STACK`
+
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=42E6B2)
+![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=42E6B2)
+![TypeScript](https://img.shields.io/badge/TypeScript-0D1117?style=for-the-badge&logo=typescript&logoColor=42E6B2)
+![React](https://img.shields.io/badge/React-0D1117?style=for-the-badge&logo=react&logoColor=42E6B2)
+![Git](https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=42E6B2)
+![Linux](https://img.shields.io/badge/Linux-0D1117?style=for-the-badge&logo=linux&logoColor=42E6B2)
+
+</div>
+
+### `05 / GITHUB ACTIVITY`
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=qixuansean&show_icons=true&hide_border=true&bg_color=0D1117&title_color=42E6B2&icon_color=42E6B2&text_color=C9D1D9" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=qixuansean&layout=compact&hide_border=true&bg_color=0D1117&title_color=42E6B2&text_color=C9D1D9" />
+
+</div>
+
+---
+
+<div align="center">
+
+```text
+[ SYSTEM STATUS: ALWAYS EXPERIMENTING ]
+
+THINK DIFFERENTLY.
+BUILD FEARLESSLY.
+EXPLORE ENDLESSLY.
+```
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:42E6B2&height=100&section=footer" width="100%" />
+
+</div>
