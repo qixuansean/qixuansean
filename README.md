@@ -28,14 +28,14 @@
   <a href="https://ngqixuan.com">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/link-web.svg">
-      <img src="assets/link-web-light.svg" height="34" alt="ngqixuan.com">
+      <img src="assets/link-web-light.svg" width="48.5%" alt="ngqixuan.com">
     </picture>
   </a>
   &ensp;
   <a href="https://github.com/qixuansean">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/link-github.svg">
-      <img src="assets/link-github-light.svg" height="34" alt="GitHub - qixuansean">
+      <img src="assets/link-github-light.svg" width="48.5%" alt="GitHub - qixuansean">
     </picture>
   </a>
 </p>
@@ -53,23 +53,17 @@
 
 ## <samp>04 / TECH STACK</samp>
 
-<p align="center">
-  <sub>[ LANGUAGES ]</sub><br>
-  <kbd>RUST</kbd> <kbd>PYTHON</kbd> <kbd>JAVASCRIPT</kbd> <kbd>TYPESCRIPT</kbd>
-  <br><br>
-  <sub>[ INTERFACE ]</sub><br>
-  <kbd>REACT</kbd> <kbd>NEXT.JS</kbd>
-  <br><br>
-  <sub>[ TOOLS ]</sub><br>
-  <kbd>GIT</kbd> <kbd>LINUX</kbd>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/tech-stack.svg">
+  <img src="assets/tech-stack-light.svg" width="100%" alt="Tech stack: Rust, Python, JavaScript, TypeScript, React, Next.js, Git, Linux">
+</picture>
 
 ## <samp>05 / ACTIVITY</samp>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=qixuansean&hide_border=true&background=0F1626&border=1F2937&stroke=2F81F7&ring=39D0FF&fire=2F81F7&currStreakNum=58A6FF&sideNums=58A6FF&currStreakLabel=C9D1D9&sideLabels=8B949E&dates=8B949E">
-    <img width="60%" src="https://streak-stats.demolab.com/?user=qixuansean&hide_border=true&background=F6F8FA&border=D0D7DE&stroke=0969DA&ring=1F6FEB&fire=0969DA&currStreakNum=0969DA&sideNums=0969DA&currStreakLabel=24292F&sideLabels=57606A&dates=57606A" alt="Live GitHub contribution and streak stats for qixuansean">
+    <img width="100%" src="https://streak-stats.demolab.com/?user=qixuansean&hide_border=true&background=F6F8FA&border=D0D7DE&stroke=0969DA&ring=1F6FEB&fire=0969DA&currStreakNum=0969DA&sideNums=0969DA&currStreakLabel=24292F&sideLabels=57606A&dates=57606A" alt="Live GitHub contribution and streak stats for qixuansean">
   </picture>
 </p>
 
