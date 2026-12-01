@@ -1,57 +1,76 @@
 <!--
   QIXUAN SEAN // SYSTEM PANEL
-  style   ASCII / mono / blue HUD
-  tokens  bg #0A0E1A / panel #0F1626 / line #1F2937 / primary #2F81F7
+  theme   dark + light
+  dark    bg #0A0E1A / panel #0F1626 / line #1F2937 / primary #2F81F7
           bright #58A6FF / cyan #39D0FF / text #C9D1D9 / muted #8B949E
+  light   bg #FFFFFF / panel #F6F8FA / line #D0D7DE / primary #0969DA
+          bright #218BFF / cyan #0A7EA4 / text #24292F / muted #57606A
   type    ui-monospace, SFMono-Regular, Menlo, Consolas
-  assets  hero.svg / status.svg / identity.svg / link-*.svg
+  assets  *-light.svg pairs / all tags use <picture> for theme switching
 -->
 
 <div align="center">
-  <img src="assets/hero.svg" width="100%" alt="Qixuan Sean - blue ASCII wordmark system panel">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero.svg">
+    <img src="assets/hero-light.svg" width="100%" alt="Qixuan Sean - blue ASCII wordmark system panel">
+  </picture>
 </div>
 
 <div align="center">
-  <img src="assets/status.svg" width="100%" alt="System status: online, exploring, Malaysia, UTC+8">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/status.svg">
+    <img src="assets/status-light.svg" width="100%" alt="System status: online, exploring, Malaysia, UTC+8">
+  </picture>
 </div>
 
 <!-- GitHub strips CSS from READMEs: link chips are local SVGs, so color and rule are custom; true hover animation needs a real page. -->
 <p align="center">
-  <a href="https://ngqixuan.com"><img src="assets/link-web.svg" height="34" alt="ngqixuan.com"></a>
+  <a href="https://ngqixuan.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/link-web.svg">
+      <img src="assets/link-web-light.svg" height="34" alt="ngqixuan.com">
+    </picture>
+  </a>
   &ensp;
-  <a href="https://github.com/qixuansean"><img src="assets/link-github.svg" height="34" alt="GitHub - qixuansean"></a>
+  <a href="https://github.com/qixuansean">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/link-github.svg">
+      <img src="assets/link-github-light.svg" height="34" alt="GitHub - qixuansean">
+    </picture>
+  </a>
 </p>
 
-<img src="assets/identity.svg" width="100%" alt="Identity and current focus: Qixuan Sean, independent full-stack and systems developer, Malaysia UTC+8; AI, systems, software, open source">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/identity.svg">
+  <img src="assets/identity-light.svg" width="100%" alt="Identity and current focus: Qixuan Sean, independent full-stack and systems developer, Malaysia UTC+8; AI, systems, software, open source">
+</picture>
 
 ## <samp>03 / PROJECTS</samp>
 
 | **OCN** | **Swim** | **SOL-RA** |
 | :---: | :---: | :---: |
-| <sub>Experimental intelligent compute architecture.</sub><br><br>![PUBLIC](https://img.shields.io/badge/PUBLIC-2F81F7?style=flat-square&labelColor=0F1626)<br><br>![Rust](https://img.shields.io/badge/Rust-0F1626?style=flat-square&logo=rust&logoColor=58A6FF) ![QUIC](https://img.shields.io/badge/QUIC-0F1626?style=flat-square&logoColor=58A6FF)<br><br><a href="https://github.com/qixuansean/Open-Compute-Network"><img src="assets/link-repo.svg" height="28" alt="Open OCN repository"></a> | <sub>Swim - 围绕游泳训练构建的学习进度追踪器。<br>用于记录练习、追踪学习里程碑，并可视化长期进步。</sub><br><br>![PUBLIC](https://img.shields.io/badge/PUBLIC-2F81F7?style=flat-square&labelColor=0F1626) ![EARLY STAGE](https://img.shields.io/badge/EARLY_STAGE-1F2937?style=flat-square&labelColor=0F1626)<br><br>![Next.js](https://img.shields.io/badge/Next.js-0F1626?style=flat-square&logo=nextdotjs&logoColor=58A6FF) ![TypeScript](https://img.shields.io/badge/TypeScript-0F1626?style=flat-square&logo=typescript&logoColor=58A6FF) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0F1626?style=flat-square&logo=postgresql&logoColor=58A6FF)<br><br><a href="https://github.com/qixuansean/swim-Study-Progress-Tracker-SWIMMING-"><img src="assets/link-repo.svg" height="28" alt="Open Swim repository"></a> | <sub>Experimental software project / not public.</sub><br><br>![PRIVATE](https://img.shields.io/badge/PRIVATE-1F2937?style=flat-square&labelColor=0F1626) ![EXPERIMENTAL](https://img.shields.io/badge/EXPERIMENTAL-1F2937?style=flat-square&labelColor=0F1626)<br><br>`SOFTWARE` `R&D` |
+| <sub>Experimental intelligent compute architecture.</sub><br><br><kbd>PUBLIC</kbd><br><br><kbd>RUST</kbd> <kbd>QUIC</kbd><br><br><a href="https://github.com/qixuansean/Open-Compute-Network"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-repo.svg"><img src="assets/link-repo-light.svg" height="28" alt="Open OCN repository"></picture></a> | <sub>Swim - 围绕游泳训练构建的学习进度追踪器。<br>用于记录练习、追踪学习里程碑，并可视化长期进步。</sub><br><br><kbd>PUBLIC</kbd> <kbd>EARLY STAGE</kbd><br><br><kbd>NEXT.JS</kbd> <kbd>TYPESCRIPT</kbd> <kbd>POSTGRESQL</kbd><br><br><a href="https://github.com/qixuansean/swim-Study-Progress-Tracker-SWIMMING-"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-repo.svg"><img src="assets/link-repo-light.svg" height="28" alt="Open Swim repository"></picture></a> | <sub>Experimental software project / not public.</sub><br><br><kbd>PRIVATE</kbd> <kbd>EXPERIMENTAL</kbd><br><br><kbd>SOFTWARE</kbd> <kbd>R&amp;D</kbd> |
 
 ## <samp>04 / TECH STACK</samp>
 
 <p align="center">
   <sub>[ LANGUAGES ]</sub><br>
-  <img src="https://img.shields.io/badge/Rust-0F1626?style=flat-square&logo=rust&logoColor=58A6FF" alt="Rust">
-  <img src="https://img.shields.io/badge/Python-0F1626?style=flat-square&logo=python&logoColor=58A6FF" alt="Python">
-  <img src="https://img.shields.io/badge/JavaScript-0F1626?style=flat-square&logo=javascript&logoColor=58A6FF" alt="JavaScript">
-  <img src="https://img.shields.io/badge/TypeScript-0F1626?style=flat-square&logo=typescript&logoColor=58A6FF" alt="TypeScript">
+  <kbd>RUST</kbd> <kbd>PYTHON</kbd> <kbd>JAVASCRIPT</kbd> <kbd>TYPESCRIPT</kbd>
   <br><br>
   <sub>[ INTERFACE ]</sub><br>
-  <img src="https://img.shields.io/badge/React-0F1626?style=flat-square&logo=react&logoColor=58A6FF" alt="React">
-  <img src="https://img.shields.io/badge/Next.js-0F1626?style=flat-square&logo=nextdotjs&logoColor=58A6FF" alt="Next.js">
+  <kbd>REACT</kbd> <kbd>NEXT.JS</kbd>
   <br><br>
   <sub>[ TOOLS ]</sub><br>
-  <img src="https://img.shields.io/badge/Git-0F1626?style=flat-square&logo=git&logoColor=58A6FF" alt="Git">
-  <img src="https://img.shields.io/badge/Linux-0F1626?style=flat-square&logo=linux&logoColor=58A6FF" alt="Linux">
+  <kbd>GIT</kbd> <kbd>LINUX</kbd>
 </p>
 
 ## <samp>05 / ACTIVITY</samp>
 
 <p align="center">
-  <img width="60%" src="https://streak-stats.demolab.com/?user=qixuansean&hide_border=true&background=0F1626&border=1F2937&stroke=2F81F7&ring=39D0FF&fire=2F81F7&currStreakNum=58A6FF&sideNums=58A6FF&currStreakLabel=C9D1D9&sideLabels=8B949E&dates=8B949E" alt="Live GitHub contribution and streak stats for qixuansean">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=qixuansean&hide_border=true&background=0F1626&border=1F2937&stroke=2F81F7&ring=39D0FF&fire=2F81F7&currStreakNum=58A6FF&sideNums=58A6FF&currStreakLabel=C9D1D9&sideLabels=8B949E&dates=8B949E">
+    <img width="60%" src="https://streak-stats.demolab.com/?user=qixuansean&hide_border=true&background=F6F8FA&border=D0D7DE&stroke=0969DA&ring=1F6FEB&fire=0969DA&currStreakNum=0969DA&sideNums=0969DA&currStreakLabel=24292F&sideLabels=57606A&dates=57606A" alt="Live GitHub contribution and streak stats for qixuansean">
+  </picture>
 </p>
 
 <p align="center"><samp>[ LIVE / GITHUB CONTRIBUTIONS + STREAK ]</samp></p>
@@ -63,4 +82,7 @@
   <sub>QIXUAN SEAN / MALAYSIA / UTC+8 / NGQIXUAN.COM / GITHUB</sub>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0E1A,100:2F81F7&height=110&section=footer" width="100%" alt="">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/wave.svg">
+  <img src="assets/wave-light.svg" width="100%" alt="">
+</picture>

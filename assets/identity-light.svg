@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-labelledby="identityTitle identityDesc">
+  <title id="identityTitle">Qixuan Sean - identity and current focus</title>
+  <desc id="identityDesc">Terminal-style identity panel and a four-track focus panel: AI, systems, software, open source.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset=".55" stop-color="#EEF3F8"/>
+      <stop offset="1" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="0" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#218BFF"/>
+      <stop offset="1" stop-color="#0A7EA4"/>
+    </linearGradient>
+    <linearGradient id="hair" x1="0" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0969DA" stop-opacity="0"/>
+      <stop offset=".2" stop-color="#0969DA" stop-opacity=".55"/>
+      <stop offset=".8" stop-color="#0969DA" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#0969DA" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#D0D7DE" stroke-width="1" opacity=".3"/>
+    </pattern>
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#218BFF" opacity=".028"/>
+    </pattern>
+  </defs>
+
+  <rect x=".5" y=".5" width="999" height="359" rx="6" fill="url(#bg)" stroke="#D0D7DE"/>
+  <rect x="1" y="1" width="998" height="358" rx="5" fill="url(#grid)" opacity=".55"/>
+  <rect x="1" y="1" width="998" height="358" rx="5" fill="url(#scanlines)"/>
+  <line x1="8" y1="1" x2="992" y2="1" stroke="url(#hair)"/>
+  <rect x=".5" y="10" width="3" height="340" rx="1.5" fill="url(#accent)" opacity=".8"/>
+
+  <g stroke="#0969DA" stroke-width="1.1" fill="none" opacity=".45">
+    <path d="M14 34V14H34"/>
+    <path d="M966 14H986V34"/>
+    <path d="M14 326V346H34"/>
+    <path d="M966 346H986V326"/>
+  </g>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <text x="32" y="34" font-size="10" letter-spacing="2" fill="#57606A">[ 01 / IDENTITY ]</text>
+    <text x="624" y="34" font-size="10" letter-spacing="2" fill="#57606A">[ 02 / CURRENT FOCUS ]</text>
+    <line x1="32" y1="48" x2="968" y2="48" stroke="#D0D7DE"/>
+    <line x1="592" y1="66" x2="592" y2="316" stroke="#D0D7DE"/>
+
+    <text x="32" y="80" font-size="12" letter-spacing="1" fill="#0969DA">$ <tspan fill="#57606A">whoami</tspan></text>
+    <text x="32" y="106" font-size="17" font-weight="600" letter-spacing="1" fill="#218BFF">QIXUAN SEAN / qixuansean</text>
+    <text x="32" y="128" font-size="13" letter-spacing=".4" fill="#24292F">Independent Full-Stack &amp; Systems Developer</text>
+    <text x="32" y="148" font-size="12" letter-spacing=".8" fill="#57606A">MALAYSIA / UTC+8 / INDEPENDENT DEVELOPER</text>
+
+    <line x1="32" y1="164" x2="560" y2="164" stroke="#D0D7DE"/>
+    <text x="32" y="188" font-size="12" letter-spacing="1" fill="#0969DA">$ <tspan fill="#57606A">mission</tspan></text>
+    <text x="32" y="211" font-size="12" letter-spacing=".2" fill="#24292F">Explore ideas beyond conventional boundaries.</text>
+    <text x="32" y="229" font-size="12" letter-spacing=".2" fill="#24292F">Turn experimental concepts into real software.</text>
+    <text x="32" y="247" font-size="12" letter-spacing=".2" fill="#24292F">Focused on software engineering, AI, and non-traditional computing.</text>
+    <text x="32" y="265" font-size="12" letter-spacing=".2" fill="#24292F">Build things that challenge conventional technical assumptions.</text>
+
+    <text x="32" y="294" font-size="12" letter-spacing="1" fill="#0969DA">$ <tspan fill="#57606A">status</tspan></text>
+    <text x="32" y="314" font-size="12" letter-spacing="1" fill="#0A7EA4">BUILDING IN PUBLIC / OPEN SOURCE</text>
+
+    <text x="624" y="82" font-size="13" font-weight="600" letter-spacing="1" fill="#218BFF">[+] <tspan fill="#24292F">AI</tspan></text>
+    <text x="624" y="100" font-size="11" letter-spacing=".4" fill="#57606A">[ LOCAL AI / INTELLIGENT SYSTEMS / LLM TOOLS ]</text>
+
+    <text x="624" y="138" font-size="13" font-weight="600" letter-spacing="1" fill="#218BFF">[+] <tspan fill="#24292F">SYSTEMS</tspan></text>
+    <text x="624" y="156" font-size="11" letter-spacing=".4" fill="#57606A">[ MEMORY ARCHITECTURE / COMPUTE EXPERIMENTS ]</text>
+
+    <text x="624" y="194" font-size="13" font-weight="600" letter-spacing="1" fill="#218BFF">[+] <tspan fill="#24292F">SOFTWARE</tspan></text>
+    <text x="624" y="212" font-size="11" letter-spacing=".4" fill="#57606A">[ DEV TOOLS / APPLICATION ARCHITECTURE ]</text>
+
+    <text x="624" y="250" font-size="13" font-weight="600" letter-spacing="1" fill="#218BFF">[+] <tspan fill="#24292F">OPEN SOURCE</tspan></text>
+    <text x="624" y="268" font-size="11" letter-spacing=".4" fill="#57606A">[ BUILD AND IMPROVE USEFUL PROJECTS ]</text>
+
+    <text x="624" y="314" font-size="10" letter-spacing="1" fill="#57606A">[ 04 TRACKS / ACTIVE ]</text>
+  </g>
+</svg>

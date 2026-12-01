@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="110" viewBox="0 0 1200 110" role="img" aria-labelledby="waveTitle">
+  <title id="waveTitle">Blue HUD wave footer</title>
+  <defs>
+    <linearGradient id="wave" x1="0" y1="0" x2="0" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset=".35" stop-color="#FFFFFF" stop-opacity=".9"/>
+      <stop offset=".8" stop-color="#218BFF" stop-opacity=".75"/>
+      <stop offset="1" stop-color="#0969DA"/>
+    </linearGradient>
+    <linearGradient id="wave2" x1="0" y1="0" x2="0" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#218BFF" stop-opacity="0"/>
+      <stop offset="1" stop-color="#0A7EA4" stop-opacity=".28"/>
+    </linearGradient>
+  </defs>
+  <path d="M0 46C170 82 330 18 600 44C870 70 1030 28 1200 56V110H0Z" fill="url(#wave)"/>
+  <path d="M0 76C190 96 360 50 600 68C840 86 1010 58 1200 80V110H0Z" fill="url(#wave2)"/>
+  <path d="M0 46C170 82 330 18 600 44C870 70 1030 28 1200 56" fill="none" stroke="#0969DA" stroke-width="1" opacity=".3"/>
+</svg>

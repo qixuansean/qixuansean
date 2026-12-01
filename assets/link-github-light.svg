@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="40" viewBox="0 0 260 40" role="img" aria-labelledby="githubTitle githubDesc">
+  <title id="githubTitle">GitHub - qixuansean</title>
+  <desc id="githubDesc">GitHub profile link.</desc>
+  <defs>
+    <linearGradient id="rule" x1="14" y1="0" x2="246" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0969DA" stop-opacity=".15"/>
+      <stop offset=".5" stop-color="#0A7EA4" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#0969DA" stop-opacity=".15"/>
+    </linearGradient>
+  </defs>
+  <rect x=".5" y=".5" width="259" height="39" rx="4" fill="#F6F8FA" stroke="#D0D7DE"/>
+  <rect x="0" y="0" width="3" height="40" rx="1.5" fill="#0969DA"/>
+  <rect x="14" y="32" width="232" height="1" fill="url(#rule)"/>
+  <text x="16" y="24" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.6" fill="#24292F">[ GITHUB -&gt; QIXUANSEAN ]</text>
+</svg>
