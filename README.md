@@ -1,9 +1,3 @@
-# `QIXUAN SEAN`
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=900&color=42E6B2&center=true&vCenter=true&width=650&lines=INDEPENDENT+DEVELOPER;BUILDING+THE+UNBUILT.;EXPLORING+WHAT'S+POSSIBLE.;THINK.+BUILD.+EXPERIMENT." alt="Typing SVG" />
-
 <br>
 
 ```text
